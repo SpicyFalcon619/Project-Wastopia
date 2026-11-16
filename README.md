@@ -1,108 +1,54 @@
-# Project Wastopia ♻️
+# Wastopia
 
-A blockchain-powered waste-to-energy platform designed to bring **transparency, efficiency, and community engagement** to global waste management.
-Built with **Next.js, TypeScript, and Tailwind CSS** for scalability and modern UI.
+**A blockchain-backed waste-to-energy platform concept** for making waste collection and energy recovery transparent, rewarded and accountable. Best Emerging Team in the Blockchain category at **UIU CSE FEST 2025**.
 
----
+**[project-wastopia.vercel.app](https://project-wastopia.vercel.app)**
 
-## 🚀 Live Demo
+> **Status:** the website presenting the concept is built. The blockchain layer (Hyperledger Fabric or Besu) and the user dashboard for tracking waste are planned (see the roadmap). The site does not process real waste data.
 
-👉 [project-wastopia.vercel.app](https://project-wastopia.vercel.app)
+## The idea
 
----
+Waste management loses trust at every handover: nobody can verify that collected waste reached a recycler or a power plant, communities have no reason to sort their waste, and authorities lack a reliable picture of the whole chain. Wastopia proposes one shared, tamper-evident record of that chain, with incentives for the people who take part.
 
-## ✨ Features
+| Pillar | What it would do |
+|---|---|
+| **Transparent tracking** | Record each stage of collection and energy generation on a shared ledger |
+| **Waste-to-energy dashboard** | Show waste streams and how efficiently they convert to energy |
+| **Community incentives** | Reward recycling and awareness programmes |
+| **Government collaboration** | A framework for policy integration and monitoring |
+| **Impact analytics** | Track environmental and sustainability results |
 
-* 🔗 **Blockchain Integration** – Enables transparent tracking of waste collection and energy generation.
-* ⚡ **Waste-to-Energy Dashboard** – Visualizes waste streams and conversion efficiency.
-* 🎯 **Community Engagement** – Incentivized recycling programs and awareness campaigns.
-* 🏛️ **Government Collaboration** – Framework for policy integration and monitoring.
-* 📊 **Analytics & Insights** – Real-time monitoring of impact and sustainability metrics.
+## Built with
 
----
+Next.js (App Router) · TypeScript · Tailwind CSS · Framer Motion · deployed on Vercel.
 
-## 🛠️ Tech Stack
+## Run it locally
 
-* **Frontend:** Next.js (App Router) + TypeScript
-* **Styling:** Tailwind CSS + Framer Motion (animations)
-* **Blockchain:** Hyperledger Fabric / Besu *(planned integration)*
-* **Deployment:** Vercel
-* **Monitoring:** @vercel/analytics + @vercel/speed-insights
-
----
-
-## 📂 Project Structure
-
-```
-wastopia/
- ├── public/          # Static assets (images, icons, etc.)
- ├── src/
- │   ├── app/         # App Router pages
- │   ├── components/  # Reusable UI components
- │   └── styles/      # Global & component-level styles
- ├── package.json
- ├── next.config.ts
- └── README.md
-```
-
----
-
-## ⚡ Getting Started
-
-### 1. Clone the Repository
-
-```
+```bash
 git clone https://github.com/SpicyFalcon619/Project-Wastopia.git
 cd Project-Wastopia
-```
-
-### 2. Install Dependencies
-
-```
 npm install
+npm run dev      # http://localhost:3000
 ```
 
-### 3. Run the Development Server
+`npm run build && npm start` runs the production build.
 
+## Roadmap
+
+- [ ] Blockchain module (Hyperledger Fabric or Besu)
+- [ ] User dashboard for tracking waste
+- [ ] Tools for government and NGO partners
+- [ ] ML-based analytics
+- [ ] Scaling and a token-based incentive system
+
+## Project structure
+
+```text
+src/app/          pages (App Router)
+src/components/   reusable UI components
+public/           images and icons
 ```
-npm run dev
-```
 
-Now open [http://localhost:3000](http://localhost:3000) in your browser.
+## Author
 
-### 4. Build for Production
-
-```
-npm run build
-npm start
-```
-
----
-
-## 📈 Roadmap
-
-* [ ] Integrate blockchain modules (Hyperledger Fabric / Besu).
-* [ ] Build user dashboard for waste tracking.
-* [ ] Add government/NGO collaboration tools.
-* [ ] Expand analytics with ML/AI insights.
-* [ ] Global scaling & tokenization system.
-
----
-
-## 🤝 Contributing
-
-Pull requests are welcome! For major changes, please open an issue first to discuss.
-
----
-
-## 📜 License
-
-This project is licensed under the **MIT License** – feel free to use, modify, and share.
-
----
-
-## 👨‍💻 Author
-
-**Ahmad Maruf Hossain**
-CSE undergrad | Coder | Linux tinkerer | Blockchain enthusiast
-🌐 [Portfolio](https://spicyfalcon619.github.io/)
+A team project from United International University, presented at UIU CSE FEST 2025. Repository maintained by Ahmad Maruf Hossain ([@SpicyFalcon619](https://github.com/SpicyFalcon619)); portfolio at [spicyfalcon619.github.io](https://spicyfalcon619.github.io).
