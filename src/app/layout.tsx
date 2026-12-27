@@ -18,8 +18,11 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Wastopia - Blockchain Waste Management',
-  description: 'A blockchain and IoT platform for transparent, incentive-driven waste management.',
+  metadataBase: new URL('https://project-wastopia.vercel.app'),
+  title: 'Wastopia | A concept for transparent waste management',
+  description: 'The concept for a blockchain and IoT platform that makes waste collection transparent and rewards people who take part. Best Emerging Team, Blockchain category, UIU CSE FEST 2025.',
+  alternates: { canonical: '/' },
+  openGraph: { title: 'Wastopia', description: 'The concept for a blockchain and IoT platform for transparent, rewarded waste management.', url: '/', type: 'website' },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

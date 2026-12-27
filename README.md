@@ -20,7 +20,7 @@ Waste management loses trust at every handover: nobody can verify that collected
 
 ## Built with
 
-Next.js (App Router) · TypeScript · Tailwind CSS · Framer Motion · deployed on Vercel.
+Next.js (App Router) · TypeScript · plain CSS · deployed on Vercel.
 
 ## Run it locally
 

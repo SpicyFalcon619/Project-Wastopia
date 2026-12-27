@@ -173,7 +173,7 @@ export default function WastopiaPage() {
       <main>
         <section className="card reveal">
           <h1>Wastopia</h1>
-          <p>A blockchain and IoT platform for transparent, incentive-driven waste management.</p>
+          <p>The concept for a blockchain and IoT platform for transparent, incentive-driven waste management. This site and the whitepaper are done; the platform itself is not built yet.</p>
           <div style={{ marginTop: '12px', display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
             <span className="pill magnetic">Blockchain</span>
             <span className="pill magnetic">IoT</span>
@@ -185,9 +185,9 @@ export default function WastopiaPage() {
         <section className="card reveal slide-left">
           <h2>Overview</h2>
           <p>
-            Wastopia is a blockchain and IoT platform that tracks all types of waste; organic, recyclable, and hazardous,
-            ensuring every step is transparent and fraud-proof. Using a hybrid Hyperledger Fabric + Besu architecture, the
-            system combines security with public trust. Smart contracts issue <strong>WastoCoin</strong> tokens to reward
+            Wastopia is a proposed blockchain and IoT platform that would track all types of waste; organic, recyclable, and hazardous,
+            to make every step transparent and hard to falsify. Using a hybrid Hyperledger Fabric + Besu architecture, the
+            design combines security with public trust. Smart contracts would issue <strong>WastoCoin</strong> tokens to reward
             proper waste disposal, motivating eco-friendly habits and empowering communities.
           </p>
         </section>
@@ -204,7 +204,7 @@ export default function WastopiaPage() {
         </section>
 
         <section className="card reveal slide-left">
-          <h2>Key Features</h2>
+          <h2>Planned Features</h2>
           <ul>
             <li>Immutable waste tracking ledger</li>
             <li>IoT-enabled SmartBin network</li>
@@ -226,8 +226,8 @@ export default function WastopiaPage() {
           <h2>Learn More</h2>
           <p>Check out the whitepaper for full technical details and impact assessment.</p>
           <div style={{ marginTop: '14px', display: 'flex', gap: '10px' }}>
-            <a href="/assets/Team Se7en_Whitepaper.pdf" target="_blank" rel="noopener noreferrer" className="pill magnetic">View Whitepaper</a>
-            <a href="https://github.com/SpicyFalcon619" target="_blank" rel="noopener noreferrer" className="pill magnetic">GitHub</a>
+            <a href="/assets/Team%20Se7en_Whitepaper.pdf" target="_blank" rel="noopener noreferrer" className="pill magnetic">View Whitepaper</a>
+            <a href="https://github.com/SpicyFalcon619/Project-Wastopia" target="_blank" rel="noopener noreferrer" className="pill magnetic">GitHub</a>
           </div>
         </section>
       </main>
